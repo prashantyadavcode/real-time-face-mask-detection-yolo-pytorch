@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+model.pth
+
+# Mac
+.DS_Store
+
+# YOLO weights
+*.pt
